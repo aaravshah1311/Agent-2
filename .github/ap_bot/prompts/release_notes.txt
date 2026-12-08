@@ -1,5 +1,4 @@
 # Author: Aarav Shah
-# Portfolio: aaravshah1311.is-great.net
 # github: github.com/aaravshah1311
 
 You are an AI assistant generating release notes. Based on the following merged Pull Requests, create well-formatted release notes.

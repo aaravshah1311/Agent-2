@@ -1,5 +1,4 @@
 # Author: Aarav Shah
-# Portfolio: aaravshah1311.is-great.net
 # github: github.com/aaravshah1311
 
 """Tests for the web authorization guard (agent2/server/auth.py — Task 14).

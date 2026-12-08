@@ -1,6 +1,5 @@
 <!--
 Author: Aarav Shah
-Portfolio: aaravshah1311.is-great.net
 github: github.com/aaravshah1311
 -->
 
@@ -624,7 +623,16 @@ each fact in exactly one place.
 | [Darshan Vakhariya](#) | **Content Creator** | Demos, walkthroughs and feature showcases; tutorials and release announcements that explain what Agent-2 does and why |
 ---
 
+## 📄 License
+
+Released under the [MIT License](LICENSE) — Copyright (c) 2026 Aarav Shah.
+
+## 👤 Author
+
+**Aarav Shah** — [github.com/aaravshah1311](https://github.com/aaravshah1311)
+
+---
+
 <p align="center">
-  <sub>Built by <a href="https://github.com/aaravshah1311">Aarav Shah</a> ·
-  <a href="https://aaravshah1311.is-great.net">aaravshah1311.is-great.net</a></sub>
+  <sub>Built by <a href="https://github.com/aaravshah1311">Aarav Shah</a></sub>
 </p>

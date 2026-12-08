@@ -1,6 +1,5 @@
 #!/usr/bin/env bash
 # Author: Aarav Shah
-# Portfolio: aaravshah1311.is-great.net
 # github: github.com/aaravshah1311
 #
 # Launches Agent2 inside the container. The image already built /app/.venv and

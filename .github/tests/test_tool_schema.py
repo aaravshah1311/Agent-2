@@ -1,5 +1,4 @@
 # Author: Aarav Shah
-# Portfolio: aaravshah1311.is-great.net
 # github: github.com/aaravshah1311
 
 """Provider tool-schema conformance (the `update_project_doc` 400).

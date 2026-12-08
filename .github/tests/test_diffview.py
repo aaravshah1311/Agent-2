@@ -1,5 +1,4 @@
 # Author: Aarav Shah
-# Portfolio: aaravshah1311.is-great.net
 # github: github.com/aaravshah1311
 
 """Tests for `agent2/cli/diffview.py`'s full-screen viewer (Ctrl+B, Task 12).

@@ -1,5 +1,4 @@
 # Author: Aarav Shah
-# Portfolio: aaravshah1311.is-great.net
 # github: github.com/aaravshah1311
 
 """Tests for the ONE ephemeral menu system — `agent2/cli/palette.py` (Task 13).

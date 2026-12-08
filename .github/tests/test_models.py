@@ -1,5 +1,4 @@
 # Author: Aarav Shah
-# Portfolio: aaravshah1311.is-great.net
 # github: github.com/aaravshah1311
 
 """Tests for model capabilities, routing and fallback (Phase 6 — Tasks 17-19).
