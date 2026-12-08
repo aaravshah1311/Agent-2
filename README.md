@@ -625,7 +625,7 @@ each fact in exactly one place.
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE) — Copyright (c) 2026 Aarav Shah.
+Released under the [GNU General Public License v3.0](LICENSE) — Copyright (c) 2026 Aarav Shah.
 
 ## 👤 Author
 
